@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wells Fargo Banking</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- SIGN UP PAGE -->
+    <section id="signupPage" class="auth-page">
+        <div class="auth-box">
+            <div class="brand">Wells Fargo</div>
+
+            <h1>Create Account</h1>
+            <p class="subtitle">Create your online banking profile</p>
+
+            <input type="text" id="signupName" placeholder="Full Name">
+            <input type="email" id="signupEmail" placeholder="Email Address">
+            <input type="text" id="signupUsername" placeholder="Username">
+            <input type="password" id="signupPassword" placeholder="Password">
+
+            <button onclick="signup()">Create Account</button>
+
+            <p class="switch">
+                Already have an account?
+                <a href="#" onclick="showLogin()">Sign In</a>
+            </p>
+        </div>
+    </section>
+
+
+    <!-- LOGIN PAGE -->
+    <section id="loginPage" class="auth-page hidden">
+        <div class="auth-box">
+            <div class="brand">Wells Fargo</div>
+
+            <h1>Sign In</h1>
+            <p class="subtitle">Access your online banking</p>
+
+            <input type="text" id="loginUsername" placeholder="Username">
+            <input type="password" id="loginPassword" placeholder="Password">
+
+            <button onclick="login()">Sign In</button>
+
+            <p id="loginMessage"></p>
+
+            <p class="switch">
+                Don't have an account?
+                <a href="#" onclick="showSignup()">Create Account</a>
+            </p>
+        </div>
+    </section>
+
+
+    <!-- DASHBOARD -->
+    <section id="dashboardPage" class="hidden">
+
+        <header class="navbar">
+            <div class="brand">Wells Fargo</div>
+
+            <div class="nav-right">
+                <span>George Pan</span>
+                <button class="logout" onclick="logout()">Logout</button>
+            </div>
+        </header>
+
+        <div class="dashboard">
+
+            <h1>Welcome, George Pan</h1>
+            <p class="subtitle">
+                Here's your account overview
+            </p>
+
+            <div class="account-container">
+
+                <!-- CHECKING -->
+                <div class="account-card">
+                    <div class="account-header">
+                        <div>
+                            <p class="account-type">CHECKING ACCOUNT</p>
+                            <h2>Checking</h2>
+                        </div>
+
+                        <div class="account-icon">C</div>
+                    </div>
+
+                    <p class="balance-label">Available Balance</p>
+
+                    <h3 class="balance">$24,500.00</h3>
+
+                    <p class="account-number">
+                        Account ending in •••• 4821
+                    </p>
+
+                    <button class="details"
+                            onclick="showAccount('Checking Account', '$24,500.00')">
+                        View Details
+                    </button>
+                </div>
+
+
+                <!-- SAVINGS -->
+                <div class="account-card">
+                    <div class="account-header">
+                        <div>
+                            <p class="account-type">SAVINGS ACCOUNT</p>
+                            <h2>Savings</h2>
+                        </div>
+
+                        <div class="account-icon">S</div>
+                    </div>
+
+                    <p class="balance-label">Available Balance</p>
+
+                    <h3 class="balance">$0.00</h3>
+
+                    <p class="account-number">
+                        Account ending in •••• 9174
+                    </p>
+
+                    <button class="details"
+                            onclick="showAccount('Savings Account', '$0.00')">
+                        View Details
+                    </button>
+                </div>
+
+            </div>
+
+
+            <!-- ACCOUNT DETAILS -->
+            <div id="accountDetails" class="details-panel hidden">
+
+                <h2 id="detailTitle">Account Details</h2>
+
+                <div class="detail-row">
+                    <span>Account Type</span>
+                    <strong id="detailType"></strong>
+                </div>
+
+                <div class="detail-row">
+                    <span>Available Balance</span>
+                    <strong id="detailBalance"></strong>
+                </div>
+
+                <div class="detail-row">
+                    <span>Account Status</span>
+                    <strong>Active</strong>
+                </div>
+
+                <button class="close-btn"
+                        onclick="closeDetails()">
+                    Close
+                </button>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
