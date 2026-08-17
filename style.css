@@ -1,0 +1,273 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: #f4f6f8;
+    color: #202b33;
+}
+
+.hidden {
+    display: none !important;
+}
+
+/* AUTHENTICATION */
+
+.auth-page {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg, #edf2f6, #f8f9fa);
+}
+
+.auth-box {
+    width: 420px;
+    background: white;
+    padding: 40px;
+    border-radius: 10px;
+    box-shadow: 0 10px 35px rgba(0,0,0,0.12);
+}
+
+.brand {
+    font-size: 26px;
+    font-weight: bold;
+    color: #173b63;
+    margin-bottom: 30px;
+}
+
+.auth-box h1 {
+    font-size: 28px;
+    margin-bottom: 8px;
+}
+
+.subtitle {
+    color: #687782;
+    margin-bottom: 25px;
+    font-size: 14px;
+}
+
+.auth-box input {
+    width: 100%;
+    height: 48px;
+    margin-bottom: 15px;
+    padding: 0 14px;
+    border: 1px solid #aeb8bf;
+    border-radius: 5px;
+    font-size: 15px;
+}
+
+.auth-box button {
+    width: 100%;
+    height: 48px;
+    border: none;
+    border-radius: 5px;
+    background: #173b63;
+    color: white;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.auth-box button:hover {
+    background: #102d4b;
+}
+
+.switch {
+    text-align: center;
+    margin-top: 22px;
+    font-size: 14px;
+    color: #687782;
+}
+
+.switch a {
+    color: #173b63;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+
+/* NAVBAR */
+
+.navbar {
+    height: 70px;
+    background: #173b63;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 6%;
+}
+
+.navbar .brand {
+    color: white;
+    margin: 0;
+}
+
+.nav-right {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    font-size: 14px;
+}
+
+.logout {
+    background: transparent;
+    border: 1px solid white;
+    color: white;
+    padding: 9px 15px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+
+/* DASHBOARD */
+
+.dashboard {
+    max-width: 1100px;
+    margin: auto;
+    padding: 40px 20px;
+}
+
+.dashboard h1 {
+    font-size: 30px;
+    margin-bottom: 7px;
+}
+
+.account-container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 22px;
+    margin-top: 30px;
+}
+
+.account-card {
+    background: white;
+    border: 1px solid #dfe5e9;
+    border-radius: 10px;
+    padding: 28px;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.06);
+}
+
+.account-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.account-type {
+    font-size: 12px;
+    color: #71808b;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+.account-card h2 {
+    margin-top: 6px;
+    font-size: 21px;
+}
+
+.account-icon {
+    width: 42px;
+    height: 42px;
+    background: #edf2f6;
+    color: #173b63;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+}
+
+.balance-label {
+    margin-top: 30px;
+    color: #71808b;
+    font-size: 13px;
+}
+
+.balance {
+    font-size: 34px;
+    margin: 7px 0;
+}
+
+.account-number {
+    color: #71808b;
+    font-size: 13px;
+}
+
+.details {
+    margin-top: 22px;
+    padding: 11px 18px;
+    border: 1px solid #173b63;
+    background: white;
+    color: #173b63;
+    border-radius: 5px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+
+/* DETAILS */
+
+.details-panel {
+    margin-top: 25px;
+    background: white;
+    border: 1px solid #dfe5e9;
+    border-radius: 10px;
+    padding: 28px;
+}
+
+.details-panel h2 {
+    margin-bottom: 20px;
+}
+
+.detail-row {
+    display: flex;
+    justify-content: space-between;
+    padding: 15px 0;
+    border-bottom: 1px solid #edf0f2;
+}
+
+.close-btn {
+    margin-top: 20px;
+    padding: 10px 18px;
+    border: none;
+    background: #173b63;
+    color: white;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+
+/* MOBILE */
+
+@media (max-width: 700px) {
+
+    .account-container {
+        grid-template-columns: 1fr;
+    }
+
+    .auth-box {
+        width: 92%;
+        padding: 28px;
+    }
+
+    .navbar {
+        padding: 0 20px;
+    }
+
+    .nav-right span {
+        display: none;
+    }
+
+    .dashboard {
+        padding: 25px 15px;
+    }
+
+    .dashboard h1 {
+        font-size: 24px;
+    }
+}
